@@ -1,0 +1,7 @@
+AJ-101;LEGO Karácsonyi Vonat;Játék;24500;42
+AJ-102;Kötött Rénszarvasos Pulóver;Ruházat;11900;65
+AJ-103;Kézműves Mézeskalács Válogatás;Édesség;4800;120
+AJ-104;Harry Potter Díszkiadás;Könyv;18500;38
+AJ-105;Távirányítós Hókotró;Játék;15900;54
+AJ-106;Meleg Gyapjúzokni Szett;Ruházat;3900;95
+AJ-107;Belga Prémium Bonbon;Édesség;7500;80
